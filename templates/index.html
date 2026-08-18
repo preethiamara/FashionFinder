@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tagged — find where it's from</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="site-head">
+  <span class="wordmark">FASHIONFINDER</span>
+  <span class="site-head__sub">garment lookup</span>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero__copy">
+      <p class="eyebrow">upload a photo →</p>
+      <h1>What is<br>this,<br><span class="ink-red">exactly?</span></h1>
+      <p class="hero__lede">Drop in a photo of any clothing item. We'll read it like a
+        care tag — category, material, fit, hardware — then try to find where it's
+        from, or the closest things you can actually buy.</p>
+    </div>
+
+    <div class="hero__tag">
+      <form id="upload-form">
+        <label id="dropzone" for="file-input" class="tag">
+          <div id="dropzone-empty" class="tag__empty">
+            <span class="tag__plus">+</span>
+            <span class="tag__hint">Click or drop a photo</span>
+            <span class="tag__hint-small">JPG · PNG · WEBP, up to 8MB</span>
+          </div>
+          <img id="preview-img" class="tag__preview" alt="" hidden>
+          <input type="file" id="file-input" name="image" accept="image/jpeg,image/png,image/webp" hidden>
+        </label>
+
+        <div class="budget-row">
+          <label for="budget-input" class="budget-label">MAX&nbsp;$</label>
+          <input type="number" id="budget-input" name="budget" placeholder="no limit" min="0" step="1">
+        </div>
+
+        <button type="submit" id="submit-btn" class="stamp-btn" disabled>
+          <span>Identify it</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <section id="status" class="status" hidden></section>
+
+  <section id="results" class="results" hidden>
+
+    <div class="attrs-strip">
+      <div class="attrs-tag">
+        <span class="attrs-tag__hole"></span>
+        <p class="attrs-tag__label">CONTENTS</p>
+        <dl id="attrs-list" class="attrs-list"></dl>
+        <p class="attrs-tag__phrase" id="search-phrase"></p>
+      </div>
+    </div>
+
+    <h2 class="results-heading">Closest matches</h2>
+    <p id="results-empty" class="results-empty" hidden>No purchasable matches came back for this one. Try a wider budget or a clearer photo.</p>
+    <div id="results-grid" class="results-grid"></div>
+
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <p>Links come straight from search results. Reverse-image tracing only works on photos that are already listed somewhere online.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

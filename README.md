@@ -13,16 +13,18 @@ export SERPAPI_API_KEY="your-serpapi-key"           # serpapi.com — free tier 
 ```
 
 Uses Gemini (`gemini-flash-latest`) via Google AI Studio for both the image
-analysis and the agent's reasoning — no Anthropic key needed. The
-`-latest` alias always points at Google's current Flash model, so it
-won't break when a dated version gets retired.
+analysis and the agent's reasoning
 
 ## Run
 
 ```bash
-python clothing_agent.py path/to/photo.jpg
-python clothing_agent.py path/to/photo.jpg 80          # with a $80 budget
-python clothing_agent.py path/to/photo.jpg 80 https://example.com/photo.jpg  # with a public URL for reverse image search
+python3 clothing_agent.py path/to/photo.jpg
+python3 clothing_agent.py path/to/photo.jpg 80          # with a $80 budget
+python3 clothing_agent.py path/to/photo.jpg 80 https://example.com/photo.jpg  # with a public URL for reverse image search
+```
+To run on the web page 
+```bash
+python3 app.py
 ```
 
 ## How it works

@@ -8,11 +8,13 @@ a list of similar items you can actually buy.
 ```bash
 pip install -r requirements.txt
 
-export GOOGLE_API_KEY="your-google-ai-studio-key"   # get one free at aistudio.google.com/apikey
-export SERPAPI_API_KEY="your-serpapi-key"           # serpapi.com — free tier available
+cp .env.example .env    # then paste your keys into .env
 ```
 
-Uses Gemini (`gemini-flash-latest`) via Google AI Studio for both the image
+`.env` is ignored by git, so your keys stay on your machine. `GOOGLE_API_KEY`
+is required (free at aistudio.google.com/apikey); `SERPAPI_API_KEY` is optional.
+
+Uses Gemini (`gemini-flash-lite-latest`) via Google AI Studio for both the image
 analysis and the agent's reasoning
 
 ## Run
@@ -42,6 +44,66 @@ python3 app.py
 
 The agent (LangChain `AgentExecutor`) decides which tools to call and in
 what order, then synthesizes the results into a plain-language answer.
+
+## Store catalogue (crawler)
+
+Besides SerpAPI, the app searches a local catalogue crawled from Shopify
+fashion stores listed in `stores.json` (UK, Australia, Canada, India,
+France, Germany, Denmark, US...). Shopify publishes each store's products
+at `/products.json`, which gives full descriptions, fabric, tags and
+colour options, at no per-search cost.
+
+```bash
+python catalog.py            # crawl every store (a few minutes; re-run daily-ish)
+python catalog.py kith.com   # crawl one store
+python catalog.py --stats    # what's indexed
+```
+
+The crawler checks robots.txt, waits at least 1s between requests, honours
+Crawl-delay, and stops on rate limits. Products go into `catalog.db`
+(SQLite full-text search). To add a store, add any Shopify store's domain
+to `stores.json`.
+
+SerpAPI is now optional: with no `SERPAPI_API_KEY`, the app searches the
+catalogue only.
+
+With a key, each lookup makes up to 5 SerpAPI searches: Google Shopping, Google
+Images (which finds brands' own product pages, but has no prices) and Amazon
+with the main description, then Shopping and Images again with other wordings,
+since one wrong word ("collared" for a hood) can hide the product. If a brand
+is visible on the item, the second Shopping search looks for that brand.
+
+Crawled stores outside the shopper's market rank lower and are labelled
+("store in Australia"), and store items that are a poor match are left out.
+
+## Ranking (web app)
+
+Results from every source are pooled and re-ranked by `ranking.py`, not
+shown in the search engine's order. Each listing gets a 0–100 score from:
+
+- **Visual match** (55%), in two rounds: Gemini skims small thumbnails of up
+  to 180 candidates for lookalikes, then compares the best 12 with the photo
+  in detail. "Likely exact match" needs a near-perfect score and no visible
+  differences. Turn off with `VISUAL_RERANK=0`; `VISUAL_SCREEN=0` skips the
+  first round.
+- **Text match** (30%): weighted overlap between the garment's attributes
+  (type, color, material, features...) and the listing title.
+- **Quality** (15%): star rating weighted by review count.
+- **Penalties**: wrong garment type, kids' sizing, costumes/sewing
+  patterns, over budget, pre-owned (slight), sponsored (slight).
+- **Diversity**: repeated listings from one store are nudged down.
+
+Results appear as soon as the searches finish, ranked on text, and re-sort
+once the visual check is done. If a source takes over 3 seconds, the others
+are shown first. `/analyze` sends these stages as one JSON object per line.
+
+If the photo shows several garments, the page offers the others as buttons.
+
+A lookup makes about 4 Gemini calls. The free tier allows 15 a minute and 500
+a day per model; past that the app uses the backup model, and if both are out,
+results are ranked on text only.
+
+Each card shows why it ranked there (e.g. "matches black, cardigan, zip").
 
 ## Notes / limitations
 

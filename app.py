@@ -1,10 +1,12 @@
 
 
+import json
 import os
+import time
 import uuid
 import traceback
 
-from flask import Flask, request, jsonify, render_template
+from flask import Flask, Response, request, jsonify, render_template
 
 import core
 
@@ -26,8 +28,26 @@ def index():
     return render_template("index.html")
 
 
+@app.route("/regions")
+def regions():
+    return jsonify(
+        {code: {"name": r["name"], "currency": r["currency"]} for code, r in core.REGIONS.items()}
+    )
+
+
+@app.route("/catalog/stats")
+def catalog_stats():
+    import catalog
+
+    stores = [s for s in catalog.stats() if s["status"] == "ok"]
+    return jsonify(
+        {"stores": len(stores), "products": sum(s["product_count"] or 0 for s in stores)}
+    )
+
+
 @app.route("/analyze", methods=["POST"])
 def analyze():
+    started = time.perf_counter()
     if "image" not in request.files:
         return jsonify({"error": "No image uploaded."}), 400
 
@@ -41,48 +61,47 @@ def analyze():
     file.save(saved_path)
 
     budget_raw = request.form.get("budget", "").strip()
-    budget = float(budget_raw) if budget_raw else None
-
     try:
-        attributes = core.analyze_clothing_image(saved_path)
-    except Exception as exc:
-        traceback.print_exc()
-        return jsonify({"error": f"Couldn't analyze the image: {exc}"}), 500
+        budget = float(budget_raw) if budget_raw else None
+    except ValueError:
+        return jsonify({"error": "Budget must be a number."}), 400
+    region = request.form.get("region", core.DEFAULT_REGION)
 
-    search_phrase = attributes.get("search_phrase") or attributes.get("category", "clothing item")
-
+    core.load_keys()
     try:
-        shopping_results = core.shopping_search(search_phrase, max_price=budget)
+        attributes = core.analyze_clothing_image(saved_path, request.form.get("garment"))
+        core.log(f"[analyze] photo read in {time.perf_counter() - started:.1f}s")
+    except (core.MissingKeyError, core.ModelBusyError) as exc:
+        return jsonify({"error": str(exc)}), 503
     except Exception as exc:
-        traceback.print_exc()
-        shopping_results = []
-        search_error = f"Google Shopping: {exc}"
-    else:
-        search_error = None
+        print(core.redact(traceback.format_exc()))
+        return jsonify({"error": core.redact(f"Couldn't analyze the image: {exc}")}), 500
 
-    try:
-        amazon_results = core.amazon_search(search_phrase, max_price=budget)
-    except Exception as exc:
-        traceback.print_exc()
-        amazon_results = []
-        amazon_error = f"Amazon: {exc}"
-    else:
-        amazon_error = None
+    # One JSON object per line, sent as each stage is ready: the garment's
+    # attributes, then results that get better ordered until "final" is true.
+    def stream():
+        def line(**data):
+            data["elapsed_s"] = round(time.perf_counter() - started, 1)
+            return json.dumps(data) + "\n"
 
-    results = shopping_results + amazon_results
-    results.sort(
-        key=lambda r: (core.price_to_float(r.get("price")) is None, core.price_to_float(r.get("price")) or 0)
-    )
-    errors = [e for e in (search_error, amazon_error) if e]
-    search_error = " | ".join(errors) if errors else None
+        yield line(attributes=attributes, region=core.get_region(region)["name"])
+        try:
+            for results, errors, final in core.search_stages(
+                attributes, max_price=budget, region=region, image_path=saved_path
+            ):
+                core.log(
+                    f"[analyze] {len(results)} results sent at "
+                    f"{time.perf_counter() - started:.1f}s{' (final)' if final else ''}"
+                )
+                yield line(results=results, search_error=" | ".join(errors) or None, final=final)
+        except Exception as exc:
+            print(core.redact(traceback.format_exc()))
+            yield line(error=core.redact(f"The search stopped early: {exc}"))
 
-    return jsonify(
-        {
-            "attributes": attributes,
-            "search_phrase": search_phrase,
-            "results": results,
-            "search_error": search_error,
-        }
+    return Response(
+        stream(),
+        mimetype="application/x-ndjson",
+        headers={"Cache-Control": "no-store", "X-Accel-Buffering": "no"},
     )
 
 

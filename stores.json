@@ -1,0 +1,27 @@
+{
+  "_comment": "Shopify fashion stores to crawl. 'region' is the store's home market (a key from core.REGIONS). Add any Shopify store; the crawler checks robots.txt and detects its currency.",
+  "stores": [
+    {"name": "Oh Polly", "domain": "ohpolly.com", "region": "uk"},
+    {"name": "Never Fully Dressed", "domain": "neverfullydressed.co.uk", "region": "uk"},
+    {"name": "Lucy & Yak", "domain": "lucyandyak.com", "region": "uk"},
+    {"name": "Represent", "domain": "representclo.com", "region": "uk"},
+    {"name": "Beginning Boutique", "domain": "beginningboutique.com.au", "region": "au"},
+    {"name": "Meshki", "domain": "meshki.com.au", "region": "au"},
+    {"name": "Princess Polly", "domain": "princesspolly.com.au", "region": "au"},
+    {"name": "Culture Kings", "domain": "culturekings.com.au", "region": "au"},
+    {"name": "Kotn", "domain": "kotn.com", "region": "ca"},
+    {"name": "Frank And Oak", "domain": "frankandoak.com", "region": "ca"},
+    {"name": "Snitch", "domain": "snitch.co.in", "region": "in"},
+    {"name": "Nicobar", "domain": "nicobar.com", "region": "in"},
+    {"name": "Rouje", "domain": "rouje.com", "region": "fr"},
+    {"name": "Armedangels", "domain": "armedangels.com", "region": "de"},
+    {"name": "Organic Basics", "domain": "organicbasics.com", "region": "dk"},
+    {"name": "Colorful Standard", "domain": "colorfulstandard.com", "region": "dk"},
+    {"name": "Kith", "domain": "kith.com", "region": "us"},
+    {"name": "Fashion Nova", "domain": "fashionnova.com", "region": "us"},
+    {"name": "Outerknown", "domain": "outerknown.com", "region": "us"},
+    {"name": "Taylor Stitch", "domain": "taylorstitch.com", "region": "us"},
+    {"name": "Lisa Says Gah", "domain": "lisasaysgah.com", "region": "us"},
+    {"name": "Pangaia", "domain": "thepangaia.com", "region": "uk"}
+  ]
+}

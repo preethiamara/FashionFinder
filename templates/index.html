@@ -41,7 +41,12 @@
         </label>
 
         <div class="budget-row">
-          <label for="budget-input" class="budget-label">MAX&nbsp;$</label>
+          <label for="region-select" class="budget-label">SHOP&nbsp;IN</label>
+          <select id="region-select" name="region"></select>
+        </div>
+
+        <div class="budget-row">
+          <label for="budget-input" class="budget-label">MAX&nbsp;<span id="currency-symbol">$</span></label>
           <input type="number" id="budget-input" name="budget" placeholder="no limit" min="0" step="1">
         </div>
 
@@ -62,10 +67,18 @@
         <p class="attrs-tag__label">CONTENTS</p>
         <dl id="attrs-list" class="attrs-list"></dl>
         <p class="attrs-tag__phrase" id="search-phrase"></p>
+        <div id="other-garments" class="other-garments" hidden></div>
       </div>
     </div>
 
-    <h2 class="results-heading">Closest matches</h2>
+    <div class="results-head">
+      <h2 class="results-heading">Closest matches</h2>
+      <div class="sort-toggle" role="group" aria-label="Sort results">
+        <button type="button" class="sort-btn is-active" data-sort="relevance">Best match</button>
+        <button type="button" class="sort-btn" data-sort="price">Lowest price</button>
+      </div>
+    </div>
+    <p id="refine-note" class="refine-note" role="status" hidden></p>
     <p id="results-empty" class="results-empty" hidden>No purchasable matches came back for this one. Try a wider budget or a clearer photo.</p>
     <div id="results-grid" class="results-grid"></div>
 
@@ -74,6 +87,7 @@
 </main>
 
 <footer class="site-foot">
+  <p id="catalog-line" hidden></p>
   <p>Links come straight from search results. Reverse-image tracing only works on photos that are already listed somewhere online.</p>
 </footer>
 

@@ -105,6 +105,53 @@ results are ranked on text only.
 
 Each card shows why it ranked there (e.g. "matches black, cardigan, zip").
 
+## Evaluation
+
+A known-item test: take a photo of a product that is in the store catalogue,
+let Gemini describe it, and see whether the app finds that exact product.
+Measured on 23 December 2026 with 42,888 products from 22 stores.
+
+**Retrieval** (is the right product anywhere in the list, 122 products):
+
+| Search | 40 results | 150 results |
+|---|---|---|
+| Baseline: SQLite bm25 text ranking | 36 (30%) | 59 (48%) |
+| Current: bm25 blended with attribute scoring | 46 (38%) | **66 (54%)** |
+
+The first version returned 40 results and the app now uses 150, so the overall
+change is 30% to 54%. Much of that comes from the longer list: at 150 results
+each, the better scoring adds 7 products (48% to 54%).
+
+**Ranking** (where the right product lands once retrieved, 18 products, using a
+different photo from the one in the listing):
+
+| Ranking | First | Top five |
+|---|---|---|
+| Text only | 4 (22%) | 5 (28%) |
+| With photo comparison | **13 (72%)** | 14 (78%) |
+
+What these numbers don't show:
+
+- They aren't overall accuracy. The ranking test only includes products the
+  search had already found, and Google and Amazon results aren't covered.
+- The search was tuned while looking at these 122 products, so new ones may
+  score lower. On the smallest group (C, 20 products) it did not beat the
+  baseline at 150 results: 10 against 11.
+- In group A (44 products) the test photo is the listing's own photo, which
+  makes them easier to describe.
+- 18 is a small sample: the first 18 of 28 eligible products, limited by
+  Gemini's free quota. Some were also used to fix how images are numbered in
+  the prompt, and the ranking code has changed slightly since.
+
+```bash
+python evaluation/evaluate.py               # summarise the saved results
+python evaluation/evaluate.py --retrieval   # rerun the searches (needs catalog.db)
+python evaluation/evaluate.py --ranking     # rerun the photo comparison (needs a Gemini key)
+```
+
+`evaluation/items.json` lists the products, photo links and descriptions;
+`results.json` has the position of each product in each test.
+
 ## Notes / limitations
 
 - Reverse image search only works well when the photo is already a

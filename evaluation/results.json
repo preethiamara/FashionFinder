@@ -1,0 +1,1072 @@
+{
+ "retrieval": [
+  {
+   "url": "https://ohpolly.com/products/nivara-one-shoulder-maxi-dress-in-blue-polka-dot",
+   "set": "A",
+   "baseline_40": 1,
+   "baseline_150": 1,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://ohpolly.com/products/elisia-faux-fur-trim-sheer-top-in-sky-blue",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": 2,
+   "current_150": 2
+  },
+  {
+   "url": "https://neverfullydressed.co.uk/products/pink-daphne-skirt",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://neverfullydressed.co.uk/products/red-celestial-midi-dress",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 81,
+   "current_40": null,
+   "current_150": 124
+  },
+  {
+   "url": "https://lucyandyak.com/products/drew-cropped-cotton-straight-leg-trousers-in-red-and-pink-kahlo-bloom",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://lucyandyak.com/products/reggie-organic-cotton-hoodie-in-burgundy-with-cross-stitch-flowers",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 123,
+   "current_40": 12,
+   "current_150": 12
+  },
+  {
+   "url": "https://representclo.com/products/247-arc-2-trainer-black",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": 25,
+   "current_150": 36
+  },
+  {
+   "url": "https://representclo.com/products/represent-owners-club-hoodie-evergreen",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://beginningboutique.com.au/products/9-0-swim-sumba-green-floral-bikini-top",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 32,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://beginningboutique.com.au/products/violetta-mint-green-fur-trim-knit-cardigan",
+   "set": "A",
+   "baseline_40": 7,
+   "baseline_150": 7,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://meshki.com.au/products/opal-puff-sleeve-suiting-top-ivory",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": 19,
+   "current_150": 25
+  },
+  {
+   "url": "https://meshki.com.au/products/greer-knee-length-skirt-espresso",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": 74
+  },
+  {
+   "url": "https://princesspolly.com.au/products/eleanorre-batwing-v-neck-mini-dress-grey-stripe",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 14,
+   "current_40": null,
+   "current_150": 18
+  },
+  {
+   "url": "https://princesspolly.com.au/products/fawnia-frill-ruched-mini-dress-black",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://culturekings.com.au/products/saint-morta-world-tour-boxy-tee-off-white",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://culturekings.com.au/products/carre-rolling-worldwide-tee-black",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://kotn.com/products/womens-solis-ribbed-knit-2-in-1-in-dune-grass",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 87,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://kotn.com/products/womens-rosetta-wool-skirt-in-black-1",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://frankandoak.com/products/mens-woven-shirt-rain-washed-pinstripe-2mwc001fe-nvpin",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://frankandoak.com/products/mens-woven-shirt-dark-navy-2mwc0029fe-nnavy",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 99,
+   "current_40": null,
+   "current_150": 150
+  },
+  {
+   "url": "https://snitch.co.in/products/box-fit-graphic-shirt-4sfs191-01",
+   "set": "A",
+   "baseline_40": 1,
+   "baseline_150": 1,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://snitch.co.in/products/relaxed-fit-textured-trousers-4ltr003-01",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": 29,
+   "current_150": 29
+  },
+  {
+   "url": "https://nicobar.com/products/doda-dress-with-slip-fuchsia-lime-printed",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": 85
+  },
+  {
+   "url": "https://nicobar.com/products/haruto-t-shirt-navy",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 121,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://rouje.com/products/monia-top-popeline-blanc",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://rouje.com/products/terry-top-manches-longues-imprime-fleuri-noir",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://armedangels.com/products/chino-shorts-sandstone",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://armedangels.com/products/jeans-straight-qoh4t3bc04210550-1",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://organicbasics.com/products/womens-everyday-scoop-neck-long-sleeve-tee-grey-melange",
+   "set": "A",
+   "baseline_40": 1,
+   "baseline_150": 1,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://organicbasics.com/products/mens-true-regular-fit-tee-6-pack-grey-melange",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 124,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://colorfulstandard.com/products/linen-oversized-shirt-kelly-green-female",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": 38,
+   "current_150": 45
+  },
+  {
+   "url": "https://colorfulstandard.com/products/women-organic-rib-tank-top-women-tank-top-lava-grey-female",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 61,
+   "current_40": null,
+   "current_150": 60
+  },
+  {
+   "url": "https://kith.com/products/frkbdwcl27214-blk",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 133,
+   "current_40": null,
+   "current_150": 87
+  },
+  {
+   "url": "https://kith.com/products/khba030075-601",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://fashionnova.com/products/dual-layered-crewneck-sweatshirt-fncolorname-brown-combo",
+   "set": "A",
+   "baseline_40": 2,
+   "baseline_150": 2,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://fashionnova.com/products/vector-relaxed-paneled-long-sleeve-polo-fncolorname-black",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://outerknown.com/products/womens-sun-shirt-cool-water-heather",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://outerknown.com/products/marlow-shirt-hcwrm5cd7r-resale",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 148,
+   "current_40": null,
+   "current_150": 116
+  },
+  {
+   "url": "https://taylorstitch.com/products/apres-pant-in-rinsed-indigo-sashiko-2407",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 67,
+   "current_40": 13,
+   "current_150": 14
+  },
+  {
+   "url": "https://taylorstitch.com/products/division-shirt-in-rinsed-indigo-2510",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": 27,
+   "current_40": null,
+   "current_150": 62
+  },
+  {
+   "url": "https://lisasaysgah.com/products/dana-long-sleeve-tee-white-cake",
+   "set": "A",
+   "baseline_40": 33,
+   "baseline_150": 35,
+   "current_40": 4,
+   "current_150": 4
+  },
+  {
+   "url": "https://lisasaysgah.com/products/charlie-tee-6",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://thepangaia.com/products/kids-midweight-sweatshirt-and-shorts-set-black",
+   "set": "A",
+   "baseline_40": 11,
+   "baseline_150": 18,
+   "current_40": null,
+   "current_150": 124
+  },
+  {
+   "url": "https://thepangaia.com/products/mens-midweight-sweatshirt-and-straight-leg-track-pants-set-black",
+   "set": "A",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": 111
+  },
+  {
+   "url": "https://organicbasics.com/products/womens-active-flow-bike-shorts-canyon-pink",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://armedangels.com/products/chino-tm44se6u04010535",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": 147
+  },
+  {
+   "url": "https://beginningboutique.com.au/products/constance-black-bubble-hem-shorts",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://lisasaysgah.com/products/georgia-top",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": 97,
+   "current_40": 2,
+   "current_150": 2
+  },
+  {
+   "url": "https://fashionnova.com/products/second-skin-double-lined-mock-neck-pant-set-fncolorname-black",
+   "set": "B",
+   "baseline_40": 9,
+   "baseline_150": 9,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://kith.com/products/frkbdwcl27212-onm",
+   "set": "B",
+   "baseline_40": 12,
+   "baseline_150": 12,
+   "current_40": 12,
+   "current_150": 12
+  },
+  {
+   "url": "https://beginningboutique.com.au/products/joey-cream-off-shoulder-sweater",
+   "set": "B",
+   "baseline_40": 18,
+   "baseline_150": 22,
+   "current_40": 18,
+   "current_150": 20
+  },
+  {
+   "url": "https://thepangaia.com/products/womens-seamless-tank-top-black",
+   "set": "B",
+   "baseline_40": 11,
+   "baseline_150": 11,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://fashionnova.com/products/kimmy-leopard-layered-contrast-maxi-skirt-fncolorname-brown-combo",
+   "set": "B",
+   "baseline_40": 2,
+   "baseline_150": 2,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://princesspolly.com.au/products/ultra-unbothered-v-neck-graphic-tee-blue",
+   "set": "B",
+   "baseline_40": 11,
+   "baseline_150": 11,
+   "current_40": 5,
+   "current_150": 5
+  },
+  {
+   "url": "https://ohpolly.com/products/safira-ruched-plunge-midaxi-dress-black",
+   "set": "B",
+   "baseline_40": 7,
+   "baseline_150": 7,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://frankandoak.com/products/mens-knit-t-shirt-white-2mkt0001fe-wht",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://culturekings.com.au/products/saint-morta-ath-ltc-fleece-shorts-off-white",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://meshki.com.au/products/shirin-knit-top-with-shoulder-pads-grey",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://kith.com/products/nikiw1044-054",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": 79,
+   "current_40": 26,
+   "current_150": 40
+  },
+  {
+   "url": "https://rouje.com/products/tammy-top-manches-longues-mesh-bleu-1",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://ohpolly.com/products/serra-modal-off-shoulder-bubble-hem-mini-dress-black",
+   "set": "B",
+   "baseline_40": 1,
+   "baseline_150": 1,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://frankandoak.com/products/mens-woven-shirt-terra-brown-2mwc006fe-terr",
+   "set": "B",
+   "baseline_40": 5,
+   "baseline_150": 5,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://representclo.com/products/embroidered-bowling-shirt-antique-white",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": 85,
+   "current_40": 7,
+   "current_150": 7
+  },
+  {
+   "url": "https://taylorstitch.com/products/organic-cotton-shop-tee-in-army-twist-2411",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://culturekings.com.au/products/loiter-womens-low-waisted-baggy-denim-indigo-denim",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://nicobar.com/products/mandarin-collar-top-chocolate-plum",
+   "set": "B",
+   "baseline_40": 15,
+   "baseline_150": 19,
+   "current_40": 2,
+   "current_150": 2
+  },
+  {
+   "url": "https://armedangels.com/products/jeans-skinny-bzjrb3pp03240704",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://outerknown.com/products/chroma-blanket-shirt-ks-hazy-sea",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://nicobar.com/products/double-layer-dress-yellow",
+   "set": "B",
+   "baseline_40": 7,
+   "baseline_150": 7,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://representclo.com/products/initial-henley-waffle-long-sleeve-t-shirt-ice-grey-marl",
+   "set": "B",
+   "baseline_40": 1,
+   "baseline_150": 1,
+   "current_40": 1,
+   "current_150": 1
+  },
+  {
+   "url": "https://princesspolly.com.au/products/claudie-layered-lace-straight-leg-pants-white",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": 25
+  },
+  {
+   "url": "https://kotn.com/products/womens-lana-trouser-in-charcoal-pinstripe",
+   "set": "B",
+   "baseline_40": 1,
+   "baseline_150": 1,
+   "current_40": 3,
+   "current_150": 3
+  },
+  {
+   "url": "https://neverfullydressed.co.uk/products/chocolate-bandana-dog-jumper",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": 16,
+   "current_150": 21
+  },
+  {
+   "url": "https://taylorstitch.com/products/good-acre-chore-pant-in-coffee-canvas-2609",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://lucyandyak.com/products/ragan-organic-cotton-cord-jumpsuit-in-raspberry",
+   "set": "B",
+   "baseline_40": 1,
+   "baseline_150": 1,
+   "current_40": 2,
+   "current_150": 2
+  },
+  {
+   "url": "https://neverfullydressed.co.uk/products/grey-love-pinstripe-skort",
+   "set": "B",
+   "baseline_40": 1,
+   "baseline_150": 1,
+   "current_40": 15,
+   "current_150": 15
+  },
+  {
+   "url": "https://meshki.com.au/products/preston-modal-long-sleeve-top-black",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://rouje.com/products/georgette-blouse-coton-raye-bleu",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": 60,
+   "current_40": 33,
+   "current_150": 40
+  },
+  {
+   "url": "https://snitch.co.in/products/navy-chinos-4ch009-02",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://colorfulstandard.com/products/organic-flannel-shirt-polar-blue-male",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://lucyandyak.com/products/layla-organic-denim-mini-dress-in-blue-wash",
+   "set": "B",
+   "baseline_40": 3,
+   "baseline_150": 3,
+   "current_40": 2,
+   "current_150": 2
+  },
+  {
+   "url": "https://princesspolly.com.au/products/justina-bandage-mini-dress-washed-teal",
+   "set": "B",
+   "baseline_40": 2,
+   "baseline_150": 2,
+   "current_40": 5,
+   "current_150": 5
+  },
+  {
+   "url": "https://armedangels.com/products/jeans-tapered-3e7o10gt04210851",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://outerknown.com/products/the-highline-slim-jean-indigo-vintage",
+   "set": "B",
+   "baseline_40": 25,
+   "baseline_150": 35,
+   "current_40": null,
+   "current_150": 77
+  },
+  {
+   "url": "https://kith.com/products/frk11190kn-rr",
+   "set": "B",
+   "baseline_40": 1,
+   "baseline_150": 1,
+   "current_40": 13,
+   "current_150": 13
+  },
+  {
+   "url": "https://lisasaysgah.com/products/emma-long-sleeve-top-last-call",
+   "set": "B",
+   "baseline_40": 26,
+   "baseline_150": 40,
+   "current_40": 15,
+   "current_150": 15
+  },
+  {
+   "url": "https://colorfulstandard.com/products/women-organic-twill-shorts-seaside-blue",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": 75,
+   "current_40": 22,
+   "current_150": 29
+  },
+  {
+   "url": "https://thepangaia.com/products/womens-midweight-track-pants-black",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://snitch.co.in/products/stretch-baggy-trousers-4msr5538-02",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://kotn.com/products/mens-sila-linen-cargo-pant-in-dark-indigo",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://nicobar.com/products/half-sleeve-shirt-denim",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://outerknown.com/products/summerland-shorts-washed-black",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://taylorstitch.com/products/organic-cotton-tee-in-heather-oat-2409",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://snitch.co.in/products/washed-straight-fit-jeans-4msd4172-03",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": 130
+  },
+  {
+   "url": "https://frankandoak.com/products/mens-knit-sweater-black-2mkt0019fe-bla",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": 55,
+   "current_40": null,
+   "current_150": 57
+  },
+  {
+   "url": "https://meshki.com.au/products/hana-slinky-plunge-maxi-dress-sea-blue",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://rouje.com/products/malla-top-laine-manches-courtes-dentelle-noir",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://kotn.com/products/womens-luma-check-skirt-in-deep-ocean-check",
+   "set": "B",
+   "baseline_40": 21,
+   "baseline_150": 27,
+   "current_40": 24,
+   "current_150": 26
+  },
+  {
+   "url": "https://ohpolly.com/products/seamless-full-length-leggings-in-black",
+   "set": "B",
+   "baseline_40": 11,
+   "baseline_150": 11,
+   "current_40": 10,
+   "current_150": 10
+  },
+  {
+   "url": "https://culturekings.com.au/products/73studio-dune-d3-hoodie-black",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://organicbasics.com/products/smooth-corset-top-hazelnut",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://neverfullydressed.co.uk/products/wool-bryony-trouser",
+   "set": "B",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": 30,
+   "current_150": 37
+  },
+  {
+   "url": "https://ohpolly.com/products/layne-scoop-neck-cheeky-bodysuit-in-black",
+   "set": "C",
+   "baseline_40": 18,
+   "baseline_150": 25,
+   "current_40": 19,
+   "current_150": 21
+  },
+  {
+   "url": "https://lucyandyak.com/products/renata-organic-cotton-and-linen-cuffed-balloon-leg-trouser-in-blue-crayon-print",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://representclo.com/products/short-sleeve-cotton-overshirt-beige",
+   "set": "C",
+   "baseline_40": 2,
+   "baseline_150": 2,
+   "current_40": 2,
+   "current_150": 2
+  },
+  {
+   "url": "https://beginningboutique.com.au/products/myles-white-long-sleeve-drop-shoulder-mini-dress",
+   "set": "C",
+   "baseline_40": 11,
+   "baseline_150": 11,
+   "current_40": 3,
+   "current_150": 3
+  },
+  {
+   "url": "https://meshki.com.au/products/misty-mid-rise-knit-mini-skirt-red",
+   "set": "C",
+   "baseline_40": 3,
+   "baseline_150": 3,
+   "current_40": 2,
+   "current_150": 2
+  },
+  {
+   "url": "https://princesspolly.com.au/products/always-in-your-dreams-graphic-sleep-tee-blue",
+   "set": "C",
+   "baseline_40": 4,
+   "baseline_150": 4,
+   "current_40": 3,
+   "current_150": 3
+  },
+  {
+   "url": "https://culturekings.com.au/products/carre-formal-muscle-tee-morning-white",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://kotn.com/products/womens-ren-denim-in-rinse",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": 64,
+   "current_40": null,
+   "current_150": 128
+  },
+  {
+   "url": "https://frankandoak.com/products/womens-woven-jacket-black-2lwj0021fe-bla",
+   "set": "C",
+   "baseline_40": 8,
+   "baseline_150": 8,
+   "current_40": null,
+   "current_150": 84
+  },
+  {
+   "url": "https://snitch.co.in/products/washed-relaxed-fit-jeans-4je064-01",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://nicobar.com/products/akira-twist-back-dress-100-silk-a-line-fit",
+   "set": "C",
+   "baseline_40": 39,
+   "baseline_150": 51,
+   "current_40": 9,
+   "current_150": 9
+  },
+  {
+   "url": "https://rouje.com/products/damien-top-raye-acajou",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://armedangels.com/products/ccl-thalinaa-denim-short",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": 104,
+   "current_40": null,
+   "current_150": 82
+  },
+  {
+   "url": "https://organicbasics.com/products/track-shorts-mens-black",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://kith.com/products/wiwmk0008511wta",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": 112,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://fashionnova.com/products/tyson-short-sleeve-tee-fncolorname-charcoal",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://outerknown.com/products/hightide-shorts-resale",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://taylorstitch.com/products/sunset-hoodie-in-black-indigo-terry-2410",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": 144,
+   "current_40": null,
+   "current_150": 86
+  },
+  {
+   "url": "https://lisasaysgah.com/products/meals-forager-jacket-4",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  },
+  {
+   "url": "https://thepangaia.com/products/mens-midweight-straight-leg-track-pants-iron-fade",
+   "set": "C",
+   "baseline_40": null,
+   "baseline_150": null,
+   "current_40": null,
+   "current_150": null
+  }
+ ],
+ "ranking": [
+  {
+   "url": "https://beginningboutique.com.au/products/joey-cream-off-shoulder-sweater",
+   "text_only": 16,
+   "with_photo": 1
+  },
+  {
+   "url": "https://armedangels.com/products/chino-tm44se6u04010535",
+   "text_only": 51,
+   "with_photo": 35
+  },
+  {
+   "url": "https://thepangaia.com/products/womens-seamless-tank-top-black",
+   "text_only": 1,
+   "with_photo": 1
+  },
+  {
+   "url": "https://fashionnova.com/products/kimmy-leopard-layered-contrast-maxi-skirt-fncolorname-brown-combo",
+   "text_only": 1,
+   "with_photo": 1
+  },
+  {
+   "url": "https://princesspolly.com.au/products/ultra-unbothered-v-neck-graphic-tee-blue",
+   "text_only": 6,
+   "with_photo": 1
+  },
+  {
+   "url": "https://ohpolly.com/products/safira-ruched-plunge-midaxi-dress-black",
+   "text_only": 47,
+   "with_photo": 2
+  },
+  {
+   "url": "https://kith.com/products/nikiw1044-054",
+   "text_only": 27,
+   "with_photo": 11
+  },
+  {
+   "url": "https://ohpolly.com/products/serra-modal-off-shoulder-bubble-hem-mini-dress-black",
+   "text_only": 1,
+   "with_photo": 1
+  },
+  {
+   "url": "https://frankandoak.com/products/mens-woven-shirt-terra-brown-2mwc006fe-terr",
+   "text_only": 3,
+   "with_photo": 1
+  },
+  {
+   "url": "https://representclo.com/products/embroidered-bowling-shirt-antique-white",
+   "text_only": 48,
+   "with_photo": 1
+  },
+  {
+   "url": "https://nicobar.com/products/mandarin-collar-top-chocolate-plum",
+   "text_only": 31,
+   "with_photo": 1
+  },
+  {
+   "url": "https://nicobar.com/products/double-layer-dress-yellow",
+   "text_only": 6,
+   "with_photo": 1
+  },
+  {
+   "url": "https://representclo.com/products/initial-henley-waffle-long-sleeve-t-shirt-ice-grey-marl",
+   "text_only": 14,
+   "with_photo": 1
+  },
+  {
+   "url": "https://princesspolly.com.au/products/claudie-layered-lace-straight-leg-pants-white",
+   "text_only": 37,
+   "with_photo": 1
+  },
+  {
+   "url": "https://kotn.com/products/womens-lana-trouser-in-charcoal-pinstripe",
+   "text_only": 15,
+   "with_photo": 1
+  },
+  {
+   "url": "https://neverfullydressed.co.uk/products/chocolate-bandana-dog-jumper",
+   "text_only": null,
+   "with_photo": 55
+  },
+  {
+   "url": "https://lucyandyak.com/products/ragan-organic-cotton-cord-jumpsuit-in-raspberry",
+   "text_only": 1,
+   "with_photo": 1
+  },
+  {
+   "url": "https://neverfullydressed.co.uk/products/grey-love-pinstripe-skort",
+   "text_only": 91,
+   "with_photo": 96
+  }
+ ]
+}

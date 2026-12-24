@@ -31,7 +31,7 @@ python3 app.py
 
 ## How it works
 
-1. **`analyze_clothing_image`** — sends the photo to Claude's vision model
+1. **`analyze_clothing_image`** — sends the photo to Google's Gemini vision model
    and gets back structured attributes (category, color, material, fit,
    distinctive features) plus a search-engine-friendly phrase.
 2. **`reverse_image_search`** — if you have a *public URL* for the image
